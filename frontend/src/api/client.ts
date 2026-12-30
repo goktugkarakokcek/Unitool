@@ -47,7 +47,9 @@ export async function apiRequest<T>(path: string, options: RequestOptions = {}):
     data: { session },
   } = await supabase.auth.getSession();
 
-  const headers: Record<string, string> = {};
+  const headers: Record<string, string> = {
+    Accept: 'application/json',
+  };
   if (session?.access_token) {
     headers['Authorization'] = `Bearer ${session.access_token}`;
   }
