@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: unitool-api
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /api/v1/health
+    autoDeploy: true
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: CORS_ORIGINS
+        value: https://unitool1.netlify.app
+      - key: SUPABASE_URL
+        value: https://ftifzmjnanamszunxqja.supabase.co
+      - key: SUPABASE_JWT_AUDIENCE
+        value: authenticated
+      - key: GEMINI_API_KEYS
+        sync: false
+      - key: GEMINI_MODELS
+        value: gemini-3.8-flash,gemini-3.5-flash-lite,gemini-4-hydrogen
+      - key: PARSER_RATE_LIMIT_PER_MINUTE
+        value: "5"
+      - key: PARSER_RATE_LIMIT_PER_DAY
+        value: "20"
+      - key: PARSER_MAX_FILE_SIZE_MB
+        value: "10"

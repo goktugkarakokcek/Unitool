@@ -1,9 +1,9 @@
 {
   "name": "UniTool - Akademik Kontrol",
   "short_name": "UniTool",
-  "description": "Üniversite devamsızlık takibi, GPA hedef dağılımı ve vize/final çan hesaplayıcı.",
-  "start_url": "./index.html",
-  "scope": "./",
+  "description": "Üniversite devamsızlık takibi, haftalık program, GPA hedef dağılımı ve vize/final çan hesaplayıcı.",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#090d16",
@@ -11,7 +11,7 @@
   "lang": "tr-TR",
   "icons": [
     {
-      "src": "./icon.svg",
+      "src": "/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
